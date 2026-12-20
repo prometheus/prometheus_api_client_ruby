@@ -1,1 +1,3 @@
-* Yaacov Zamir <kobi.zamir@gmail.com>
+<!-- Generated from https://github.com/prometheus/org-infra/blob/main/team-members.yaml; edit the catalog instead. -->
+
+* Yaacov Zamir <kobi.zamir@gmail.com> @yaacov
